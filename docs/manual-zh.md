@@ -46,6 +46,7 @@
 
   - **仪表组件**
     - [速度仪表](#速度仪表)
+    - [摇杆](#摇杆)
   
 - [**声明**](#声明)
 - [**联系**](#联系方式)
@@ -311,6 +312,23 @@
 2. 方法📃
    - updateValue():更新当前值
    - setRange():设置数值范围
+
+## 摇杆
+### 效果:
+![摇杆](../res/demo/demo_5.gif)
+### 说明：
+1. 参数📃
+   - radius:组件半径大小
+   - side_length_triangle:方位图标三角形的边长
+   - radius_handle:摇杆手柄的半径
+   - color_brush_bottom:圆形底盘的颜色
+   - color_pen_triangle_bottom:方位图标的颜色
+   - color_pen_handle_idle:摇杆静止时手柄的颜色
+   - color_pen_handle_active:摇杆转动时手柄的颜色
+   - color_brush_handle:摇杆手柄的填充颜色
+2. 方法📃
+   - setParams():配置控件的样式参数
+   - updateValue(value):更新摇杆的角度(0~360, 0表示静止)
 
 
 # 声明

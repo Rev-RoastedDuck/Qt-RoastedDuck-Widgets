@@ -42,12 +42,14 @@
 #### Buttons-list
 <img src="res/demo/buttons-list.gif" style="border-radius: 10px;width: 30rem">
 
+#### Joystick
+<img src="res/demo/demo_5.gif" style="border-radius: 10px;width: 30rem">
+
 #### slider-bar
 <img src="res/demo/slider-bar.gif" style="border-radius: 10px;width: 30rem">
 
 #### slider-show
 <img src="res/demo/SlideshowWidget.gif" style="border-radius: 10px;width: 30rem">
-
 
 ## Quick start
 1. Place `rrd_widget` in the Python `Lib` directory.

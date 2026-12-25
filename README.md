@@ -42,6 +42,9 @@
 #### 按钮列表
 <img src="res/demo/buttons-list.gif" style="border-radius: 10px;width: 30rem">
 
+#### 摇杆
+<img src="res/demo/demo_5.gif" style="border-radius: 10px;width: 30rem">
+
 #### 滑块条
 <img src="res/demo/slider-bar.gif" style="border-radius: 10px;width: 30rem">
 

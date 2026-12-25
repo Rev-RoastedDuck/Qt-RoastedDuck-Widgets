@@ -17,3 +17,4 @@ Information:
 :license: GPLv3, see LICENSE for more details.
 """
 from .speedometer import Speedometer1,Speedometer2,Speedometer3
+from .roulette import RouletteWidget
